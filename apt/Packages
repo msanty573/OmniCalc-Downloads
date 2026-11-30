@@ -1,0 +1,76 @@
+Package: mjscalc
+Version: 3.19.3-1
+Architecture: amd64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 218725
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Breaks: omnicalc (<< 3.19.3-1)
+Replaces: omnicalc (<< 3.19.3-1)
+Filename: ./mjscalc-3.19.3-1.ubuntu.amd64.deb
+Size: 73890972
+MD5sum: 73368cb6dfdebc132ab54517832b6d75
+SHA1: 88bb5b7bc1740cb29572fd9227027085f419c19f
+SHA256: 619dcfff8cced33b63d2eb6ebfb88881896775107933a944e30cac78cc699d49
+Section: math
+Priority: optional
+Homepage: https://mjsapps.net/mjscalc/
+Description: Scientific, engineering, financial and networking calculator
+ MJSCalc is a friendly desktop calculator: scientific calculator and
+ graphing, math tools, loans and home costs, finance, a retirement planner,
+ a budget, physics, chemistry, engineering, programmer and networking
+ tools, health, dates, unit conversion and statistics.
+
+Package: mjscalc
+Version: 3.19.3-1
+Architecture: arm64
+Maintainer: MJS Applications <support@mjsapps.net>
+Installed-Size: 224163
+Depends: libc6 (>= 2.43), libfontconfig1, libfreetype6, libxkbcommon0, libxkbcommon-x11-0, libxcb-cursor0, libxcb-icccm4, libxcb-keysyms1, libegl1, libgl1, hicolor-icon-theme
+Breaks: omnicalc (<< 3.19.3-1)
+Replaces: omnicalc (<< 3.19.3-1)
+Filename: ./mjscalc-3.19.3-1.ubuntu.arm64.deb
+Size: 70258976
+MD5sum: d502456e87b2f61506e1c5ef38e155c7
+SHA1: 6da3eb4451fd9915117f2fa94e5f7b3ef2e9c649
+SHA256: 67c408be753d586feedb65d7a616a515e39af3b8ad311f1a9b6ffc719846112b
+Section: math
+Priority: optional
+Homepage: https://mjsapps.net/mjscalc/
+Description: Scientific, engineering, financial and networking calculator
+ MJSCalc is a friendly desktop calculator: scientific calculator and
+ graphing, math tools, loans and home costs, finance, a retirement planner,
+ a budget, physics, chemistry, engineering, programmer and networking
+ tools, health, dates, unit conversion and statistics.
+
+Package: omnicalc
+Version: 3.19.3-1
+Architecture: amd64
+Maintainer: MJS Applications <support@mjsapps.net>
+Depends: mjscalc (= 3.19.3-1)
+Filename: ./omnicalc-3.19.3-1.ubuntu.amd64.deb
+Size: 804
+MD5sum: 91d49b2d5fb85a2605460c2e78db7933
+SHA1: 09c13ae142f91489197bdffe1a30f86c0c7f30fb
+SHA256: 5acc4f9e412ab67b18632ffcd29e11fcfc3d5397b374a0043d97b8d0c5decdcf
+Section: oldlibs
+Priority: optional
+Homepage: https://mjsapps.net/mjscalc/
+Description: transitional package: OmniCalc is now MJSCalc
+ OmniCalc was renamed MJSCalc. This empty package installs MJSCalc and can be removed.
+
+Package: omnicalc
+Version: 3.19.3-1
+Architecture: arm64
+Maintainer: MJS Applications <support@mjsapps.net>
+Depends: mjscalc (= 3.19.3-1)
+Filename: ./omnicalc-3.19.3-1.ubuntu.arm64.deb
+Size: 804
+MD5sum: 5f393822b09a7425a409a0747cfedc43
+SHA1: f9d3d16dfac2e00dddc64466c1e4620b77f244ac
+SHA256: 980b529334ab4f692727991e928654a01e20a1e06619e19b429b8fd2c409ba99
+Section: oldlibs
+Priority: optional
+Homepage: https://mjsapps.net/mjscalc/
+Description: transitional package: OmniCalc is now MJSCalc
+ OmniCalc was renamed MJSCalc. This empty package installs MJSCalc and can be removed.
+

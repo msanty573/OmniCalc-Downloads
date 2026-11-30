@@ -1,0 +1,11 @@
+Origin: MJSCalc
+Label: MJSCalc
+Date: Mon, 30 Nov 2026 04:38:38 UTC
+Architectures: amd64 arm64
+Description: MJSCalc apt repository
+MD5Sum:
+ 0281e94271ab61943e9cbcc806bfbe96 3168 Packages
+ 17bf122b3c62385d6bcd4402e8273b88 1068 Packages.gz
+SHA256:
+ e4889c9c26237aab01128b97ccb9ffb3ff5474de0f007ae3e644b5586f74b119 3168 Packages
+ d31aa637dd84e374087619c3a63ab557aff68a0b478a532e08f9220ad91f8b9e 1068 Packages.gz
